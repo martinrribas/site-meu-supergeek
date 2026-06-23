@@ -1,0 +1,25 @@
+
+img{
+    height: 300px;
+
+    background-color: white;
+    border: 5px solid  bottom,
+        #001219,
+        #003049,
+        #005F73;
+        border-radius: 5px;
+}
+
+body{
+    background: linear-gradient(
+        to bottom,
+        #001219,
+        #003049,
+        #005F73
+    );
+    color: white;
+}
+
+
+
+

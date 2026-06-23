@@ -1,0 +1,38 @@
+body{
+background-color: rgb(16, 16, 20);
+
+}
+.card{
+display: flex;
+color: white;
+flex-direction: column;
+text-decoration: none;
+font-family: 'arial';
+gap: 15px;
+}
+.jogos{
+display: flex;
+padding: 15px;
+gap: 20px;
+flex-wrap: wrap;
+justify-content: center;
+}
+
+.card img{
+width: 200px;
+height: 280px;
+border-radius: 15px;
+}
+
+.card h3{
+margin: 0px;
+font-size: 17px;
+}
+
+.card small{
+color: grey;
+}
+
+.card span{
+color: light grey;
+}

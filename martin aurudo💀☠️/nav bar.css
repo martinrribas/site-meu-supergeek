@@ -1,0 +1,47 @@
+nav{
+background-color: black;
+color: white;
+height: 100px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+border-radius: 10px;
+padding: 0 20px;
+transition: 0.5s;
+
+
+
+
+}
+
+nav a{
+color: white;
+text-decoration: none;
+font-family: 'comic sans MS';
+
+border-radius: 5px;
+
+
+}
+nav a:hover{
+font-size: 20px;
+transition: 0.5s;
+background-color: red;
+text-decoration: underline;
+
+
+}
+
+
+nav img{
+height: 100px;
+
+
+
+
+
+}
+body{
+    margin: 0;
+    background-color: red;
+}
